@@ -1,0 +1,3623 @@
+{
+  "generatedAt": "2026-11-30T17:40:21.812Z",
+  "minYear": 2023,
+  "clusters": {
+    "roguelike-deckbuilder": {
+      "tags": [
+        "Roguelike",
+        "Deckbuilding"
+      ],
+      "totalAllTime": 1984,
+      "pulled": 1984,
+      "partial": false,
+      "releasesPerYear": {
+        "2014": 1,
+        "2015": 3,
+        "2016": 5,
+        "2017": 5,
+        "2018": 3,
+        "2019": 14,
+        "2020": 37,
+        "2021": 47,
+        "2022": 84,
+        "2023": 162,
+        "2024": 273,
+        "2025": 416,
+        "2026": 934
+      },
+      "topRecent": [
+        {
+          "steamId": 2868840,
+          "name": "Slay the Spire 2",
+          "copiesSold": 7714497,
+          "price": 24.99,
+          "reviewScore": 66,
+          "publisherClass": "AA",
+          "year": 2026
+        },
+        {
+          "steamId": 2379780,
+          "name": "Balatro",
+          "copiesSold": 6574237,
+          "price": 14.99,
+          "reviewScore": 98,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 3265700,
+          "name": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+          "copiesSold": 1314490,
+          "price": 9.99,
+          "reviewScore": 97,
+          "publisherClass": "AA",
+          "year": 2026
+        },
+        {
+          "steamId": 2784470,
+          "name": "9 Kings",
+          "copiesSold": 1229238,
+          "price": 19.99,
+          "reviewScore": 93,
+          "publisherClass": "AA",
+          "year": 2026
+        },
+        {
+          "steamId": 2495980,
+          "name": "Arrow a Row",
+          "copiesSold": 1034915,
+          "price": 0,
+          "reviewScore": 96,
+          "publisherClass": "Hobbyist",
+          "year": 2023
+        },
+        {
+          "steamId": 1296610,
+          "name": "Peglin",
+          "copiesSold": 1019208,
+          "price": 19.99,
+          "reviewScore": 84,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 2103140,
+          "name": "Magicraft",
+          "copiesSold": 950184,
+          "price": 15.99,
+          "reviewScore": 93,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 3784030,
+          "name": "RACCOIN: Coin Pusher Roguelike",
+          "copiesSold": 834845,
+          "price": 11.99,
+          "reviewScore": 85,
+          "publisherClass": "AA",
+          "year": 2026
+        },
+        {
+          "steamId": 1404850,
+          "name": "Luck be a Landlord",
+          "copiesSold": 822031,
+          "price": 9.99,
+          "reviewScore": 93,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 2753900,
+          "name": "The King is Watching",
+          "copiesSold": 678809,
+          "price": 14.99,
+          "reviewScore": 89,
+          "publisherClass": "AA",
+          "year": 2025
+        }
+      ],
+      "heatTop10Recent": 22172454,
+      "medianRecentCopies": 326,
+      "medianNote": "mediana z pełnego zbioru taga"
+    },
+    "auto-battler": {
+      "tags": [
+        "Auto Battler"
+      ],
+      "totalAllTime": 2021,
+      "pulled": 2021,
+      "partial": false,
+      "releasesPerYear": {
+        "2009": 1,
+        "2013": 1,
+        "2015": 3,
+        "2016": 2,
+        "2017": 6,
+        "2018": 6,
+        "2019": 13,
+        "2020": 42,
+        "2021": 74,
+        "2022": 126,
+        "2023": 181,
+        "2024": 276,
+        "2025": 357,
+        "2026": 933
+      },
+      "topRecent": [
+        {
+          "steamId": 3678970,
+          "name": "TBH: Task Bar Hero",
+          "copiesSold": 3566691,
+          "price": 0,
+          "reviewScore": 62,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 2239150,
+          "name": "Thronefall",
+          "copiesSold": 1710744,
+          "price": 12.99,
+          "reviewScore": 96,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 2427700,
+          "name": "Backpack Battles",
+          "copiesSold": 1605505,
+          "price": 14.99,
+          "reviewScore": 91,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 2784470,
+          "name": "9 Kings",
+          "copiesSold": 1229238,
+          "price": 19.99,
+          "reviewScore": 93,
+          "publisherClass": "AA",
+          "year": 2026
+        },
+        {
+          "steamId": 2832330,
+          "name": "Aeons Echo",
+          "copiesSold": 1215576,
+          "price": 0,
+          "reviewScore": 73,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 1013320,
+          "name": "Firestone – Idle Clicker Online RPG",
+          "copiesSold": 1146873,
+          "price": 0,
+          "reviewScore": 77,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 2471100,
+          "name": "Unnamed Space Idle",
+          "copiesSold": 850715,
+          "price": 0,
+          "reviewScore": 93,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 669330,
+          "name": "Mechabellum",
+          "copiesSold": 834504,
+          "price": 14.99,
+          "reviewScore": 84,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 1404850,
+          "name": "Luck be a Landlord",
+          "copiesSold": 822031,
+          "price": 9.99,
+          "reviewScore": 93,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 2753900,
+          "name": "The King is Watching",
+          "copiesSold": 678809,
+          "price": 14.99,
+          "reviewScore": 89,
+          "publisherClass": "AA",
+          "year": 2025
+        }
+      ],
+      "heatTop10Recent": 13660686,
+      "medianRecentCopies": 375,
+      "medianNote": "mediana z pełnego zbioru taga"
+    },
+    "action-roguelike": {
+      "tags": [
+        "Action Roguelike"
+      ],
+      "totalAllTime": 7152,
+      "pulled": 3000,
+      "partial": true,
+      "releasesPerYear": {
+        "2009": 1,
+        "2010": 1,
+        "2011": 1,
+        "2012": 4,
+        "2013": 9,
+        "2014": 29,
+        "2015": 41,
+        "2016": 52,
+        "2017": 63,
+        "2018": 72,
+        "2019": 79,
+        "2020": 97,
+        "2021": 143,
+        "2022": 224,
+        "2023": 396,
+        "2024": 526,
+        "2025": 560,
+        "2026": 702
+      },
+      "topRecent": [
+        {
+          "steamId": 3241660,
+          "name": "R.E.P.O.",
+          "copiesSold": 22291903,
+          "price": 9.99,
+          "reviewScore": 96,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 3527290,
+          "name": "PEAK",
+          "copiesSold": 20657101,
+          "price": 7.99,
+          "reviewScore": 95,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 1942280,
+          "name": "Brotato",
+          "copiesSold": 8016888,
+          "price": 4.99,
+          "reviewScore": 96,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 2881650,
+          "name": "Content Warning",
+          "copiesSold": 6337895,
+          "price": 7.99,
+          "reviewScore": 94,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 3892270,
+          "name": "Gamble With Your Friends",
+          "copiesSold": 5106746,
+          "price": 7.99,
+          "reviewScore": 92,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 3405340,
+          "name": "Megabonk",
+          "copiesSold": 4542116,
+          "price": 9.99,
+          "reviewScore": 94,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 3167020,
+          "name": "Escape From Duckov",
+          "copiesSold": 4511393,
+          "price": 17.99,
+          "reviewScore": 85,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 1145350,
+          "name": "Hades II",
+          "copiesSold": 3882496,
+          "price": 29.99,
+          "reviewScore": 96,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 2321470,
+          "name": "Deep Rock Galactic: Survivor",
+          "copiesSold": 2419723,
+          "price": 12.99,
+          "reviewScore": 86,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 1966900,
+          "name": "20 Minutes Till Dawn",
+          "copiesSold": 1757811,
+          "price": 4.99,
+          "reviewScore": 90,
+          "publisherClass": "Indie",
+          "year": 2023
+        }
+      ],
+      "heatTop10Recent": 79524072,
+      "medianRecentCopies": 1470,
+      "medianNote": "mediana z pobranego topu (partial) — realna mediana jest NIŻSZA"
+    },
+    "bullet-heaven": {
+      "tags": [
+        "Bullet Heaven"
+      ],
+      "totalAllTime": 930,
+      "pulled": 930,
+      "partial": false,
+      "releasesPerYear": {
+        "2008": 1,
+        "2013": 2,
+        "2014": 2,
+        "2015": 1,
+        "2016": 1,
+        "2017": 2,
+        "2018": 2,
+        "2019": 1,
+        "2020": 3,
+        "2021": 3,
+        "2022": 21,
+        "2023": 56,
+        "2024": 84,
+        "2025": 119,
+        "2026": 632
+      },
+      "topRecent": [
+        {
+          "steamId": 1942280,
+          "name": "Brotato",
+          "copiesSold": 8016888,
+          "price": 4.99,
+          "reviewScore": 96,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 3405340,
+          "name": "Megabonk",
+          "copiesSold": 4542116,
+          "price": 9.99,
+          "reviewScore": 94,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 2321470,
+          "name": "Deep Rock Galactic: Survivor",
+          "copiesSold": 2419723,
+          "price": 12.99,
+          "reviewScore": 86,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 1966900,
+          "name": "20 Minutes Till Dawn",
+          "copiesSold": 1757811,
+          "price": 4.99,
+          "reviewScore": 90,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 2062430,
+          "name": "BALL x PIT",
+          "copiesSold": 1681088,
+          "price": 14.99,
+          "reviewScore": 95,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 2904000,
+          "name": "The Spell Brigade",
+          "copiesSold": 1543079,
+          "price": 12.99,
+          "reviewScore": 83,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 2218750,
+          "name": "Halls of Torment",
+          "copiesSold": 1431532,
+          "price": 6.66,
+          "reviewScore": 95,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 2066020,
+          "name": "Soulstone Survivors",
+          "copiesSold": 1374700,
+          "price": 14.99,
+          "reviewScore": 91,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 2420510,
+          "name": "HoloCure - Save the Fans!",
+          "copiesSold": 1233933,
+          "price": 0,
+          "reviewScore": 99,
+          "publisherClass": "Hobbyist",
+          "year": 2023
+        },
+        {
+          "steamId": 2334730,
+          "name": "Death Must Die",
+          "copiesSold": 1122760,
+          "price": 6.99,
+          "reviewScore": 90,
+          "publisherClass": "Indie",
+          "year": 2023
+        }
+      ],
+      "heatTop10Recent": 25123630,
+      "medianRecentCopies": 244,
+      "medianNote": "mediana z pełnego zbioru taga"
+    },
+    "tactics-roguelite": {
+      "tags": [
+        "Turn-Based Tactics",
+        "Roguelike"
+      ],
+      "totalAllTime": 1393,
+      "pulled": 1393,
+      "partial": false,
+      "releasesPerYear": {
+        "2010": 1,
+        "2013": 1,
+        "2014": 5,
+        "2015": 11,
+        "2016": 10,
+        "2017": 7,
+        "2018": 10,
+        "2019": 9,
+        "2020": 34,
+        "2021": 67,
+        "2022": 99,
+        "2023": 122,
+        "2024": 206,
+        "2025": 266,
+        "2026": 545
+      },
+      "topRecent": [
+        {
+          "steamId": 1940340,
+          "name": "Darkest Dungeon® II",
+          "copiesSold": 1221852,
+          "price": 39.99,
+          "reviewScore": 75,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 1105670,
+          "name": "The Last Spell",
+          "copiesSold": 719756,
+          "price": 24.99,
+          "reviewScore": 91,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 2742830,
+          "name": "Monster Train 2",
+          "copiesSold": 559866,
+          "price": 24.99,
+          "reviewScore": 95,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 2084000,
+          "name": "Shogun Showdown",
+          "copiesSold": 385059,
+          "price": 14.99,
+          "reviewScore": 95,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 3114410,
+          "name": "Skill Legends Royale",
+          "copiesSold": 377294,
+          "price": 0,
+          "reviewScore": 74,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 1811990,
+          "name": "Wildfrost",
+          "copiesSold": 285939,
+          "price": 19.99,
+          "reviewScore": 83,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 2525310,
+          "name": "Drop Duchy",
+          "copiesSold": 284482,
+          "price": 14.99,
+          "reviewScore": 89,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 1062810,
+          "name": "Inkbound",
+          "copiesSold": 243562,
+          "price": 29.99,
+          "reviewScore": 87,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 2797340,
+          "name": "Cat God Ranch",
+          "copiesSold": 222719,
+          "price": 9.99,
+          "reviewScore": 93,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 1830970,
+          "name": "The Last Flame",
+          "copiesSold": 188481,
+          "price": 19.99,
+          "reviewScore": 85,
+          "publisherClass": "Indie",
+          "year": 2025
+        }
+      ],
+      "heatTop10Recent": 4489010,
+      "medianRecentCopies": 309,
+      "medianNote": "mediana z pełnego zbioru taga"
+    },
+    "metroidvania": {
+      "tags": [
+        "Metroidvania"
+      ],
+      "totalAllTime": 1952,
+      "pulled": 1952,
+      "partial": false,
+      "releasesPerYear": {
+        "2008": 1,
+        "2010": 3,
+        "2011": 3,
+        "2012": 8,
+        "2013": 21,
+        "2014": 36,
+        "2015": 28,
+        "2016": 69,
+        "2017": 60,
+        "2018": 63,
+        "2019": 89,
+        "2020": 114,
+        "2021": 192,
+        "2022": 177,
+        "2023": 228,
+        "2024": 265,
+        "2025": 291,
+        "2026": 304
+      },
+      "topRecent": [
+        {
+          "steamId": 1030300,
+          "name": "Hollow Knight: Silksong",
+          "copiesSold": 5776907,
+          "price": 19.99,
+          "reviewScore": 90,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 1809540,
+          "name": "Nine Sols",
+          "copiesSold": 1096939,
+          "price": 29.99,
+          "reviewScore": 94,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 2114740,
+          "name": "Blasphemous 2",
+          "copiesSold": 772476,
+          "price": 29.99,
+          "reviewScore": 91,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 813230,
+          "name": "ANIMAL WELL",
+          "copiesSold": 754243,
+          "price": 24.99,
+          "reviewScore": 96,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 1740720,
+          "name": "Have a Nice Death",
+          "copiesSold": 637241,
+          "price": 24.99,
+          "reviewScore": 86,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 1911610,
+          "name": "Windblown",
+          "copiesSold": 547642,
+          "price": 24.99,
+          "reviewScore": 89,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 2365810,
+          "name": "Pseudoregalia",
+          "copiesSold": 394771,
+          "price": 5.99,
+          "reviewScore": 97,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 2725260,
+          "name": "ENDER MAGNOLIA: Bloom in the Mist",
+          "copiesSold": 382429,
+          "price": 24.99,
+          "reviewScore": 95,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 1701520,
+          "name": "Afterimage",
+          "copiesSold": 363872,
+          "price": 24.99,
+          "reviewScore": 77,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 2751000,
+          "name": "Prince of Persia The Lost Crown",
+          "copiesSold": 329147,
+          "price": 29.99,
+          "reviewScore": 83,
+          "publisherClass": "AAA",
+          "year": 2024
+        }
+      ],
+      "heatTop10Recent": 11055667,
+      "medianRecentCopies": 461,
+      "medianNote": "mediana z pełnego zbioru taga"
+    }
+  },
+  "broadTags": {
+    "Open World Survival Craft": {
+      "tags": [
+        "Open World Survival Craft"
+      ],
+      "totalAllTime": 715,
+      "pulled": 715,
+      "partial": false,
+      "releasesPerYear": {
+        "2011": 1,
+        "2012": 1,
+        "2013": 2,
+        "2014": 9,
+        "2015": 14,
+        "2016": 24,
+        "2017": 16,
+        "2018": 31,
+        "2019": 30,
+        "2020": 77,
+        "2021": 93,
+        "2022": 47,
+        "2023": 67,
+        "2024": 89,
+        "2025": 90,
+        "2026": 124
+      },
+      "topRecent": [
+        {
+          "steamId": 1623730,
+          "name": "Palworld",
+          "copiesSold": 21208152,
+          "price": 29.99,
+          "reviewScore": 95,
+          "publisherClass": "AA",
+          "year": 2026
+        },
+        {
+          "steamId": 892970,
+          "name": "Valheim",
+          "copiesSold": 17471206,
+          "price": 29.99,
+          "reviewScore": 94,
+          "publisherClass": "AAA",
+          "year": 2026
+        },
+        {
+          "steamId": 251570,
+          "name": "7 Days to Die",
+          "copiesSold": 15935103,
+          "price": 44.99,
+          "reviewScore": 87,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 2139460,
+          "name": "Once Human",
+          "copiesSold": 12834112,
+          "price": 0,
+          "reviewScore": 79,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 526870,
+          "name": "Satisfactory",
+          "copiesSold": 7829000,
+          "price": 39.99,
+          "reviewScore": 97,
+          "publisherClass": "AAA",
+          "year": 2024
+        },
+        {
+          "steamId": 513710,
+          "name": "SCUM",
+          "copiesSold": 5863268,
+          "price": 44.99,
+          "reviewScore": 74,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 1621690,
+          "name": "Core Keeper",
+          "copiesSold": 4098852,
+          "price": 19.99,
+          "reviewScore": 93,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 1284190,
+          "name": "The Planet Crafter",
+          "copiesSold": 2600302,
+          "price": 23.99,
+          "reviewScore": 96,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 3041230,
+          "name": "Windrose",
+          "copiesSold": 2354855,
+          "price": 29.99,
+          "reviewScore": 87,
+          "publisherClass": "AA",
+          "year": 2026
+        },
+        {
+          "steamId": 1169040,
+          "name": "Necesse",
+          "copiesSold": 2328283,
+          "price": 14.99,
+          "reviewScore": 93,
+          "publisherClass": "Indie",
+          "year": 2025
+        }
+      ],
+      "heatTop10Recent": 92523133,
+      "medianRecentCopies": 4167,
+      "medianNote": "mediana z pełnego zbioru taga"
+    },
+    "Horror": {
+      "tags": [
+        "Horror"
+      ],
+      "totalAllTime": 16428,
+      "pulled": 2000,
+      "partial": true,
+      "releasesPerYear": {
+        "2006": 3,
+        "2007": 12,
+        "2008": 9,
+        "2009": 21,
+        "2010": 15,
+        "2011": 17,
+        "2012": 21,
+        "2013": 42,
+        "2014": 75,
+        "2015": 83,
+        "2016": 131,
+        "2017": 111,
+        "2018": 108,
+        "2019": 124,
+        "2020": 132,
+        "2021": 122,
+        "2022": 128,
+        "2023": 181,
+        "2024": 199,
+        "2025": 232,
+        "2026": 234
+      },
+      "topRecent": [
+        {
+          "steamId": 3241660,
+          "name": "R.E.P.O.",
+          "copiesSold": 22291903,
+          "price": 9.99,
+          "reviewScore": 96,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 3527290,
+          "name": "PEAK",
+          "copiesSold": 20657101,
+          "price": 7.99,
+          "reviewScore": 95,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 1966720,
+          "name": "Lethal Company",
+          "copiesSold": 16860089,
+          "price": 9.99,
+          "reviewScore": 97,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 1326470,
+          "name": "Sons Of The Forest",
+          "copiesSold": 16141753,
+          "price": 29.99,
+          "reviewScore": 89,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 251570,
+          "name": "7 Days to Die",
+          "copiesSold": 15935103,
+          "price": 44.99,
+          "reviewScore": 87,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 1144200,
+          "name": "Ready or Not",
+          "copiesSold": 9654501,
+          "price": 49.99,
+          "reviewScore": 79,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 1943950,
+          "name": "Escape the Backrooms",
+          "copiesSold": 8789141,
+          "price": 9.99,
+          "reviewScore": 90,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 2835570,
+          "name": "Buckshot Roulette",
+          "copiesSold": 8606058,
+          "price": 2.99,
+          "reviewScore": 95,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 3097560,
+          "name": "Liar's Bar",
+          "copiesSold": 8125210,
+          "price": 6.99,
+          "reviewScore": 89,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 2694490,
+          "name": "Path of Exile 2",
+          "copiesSold": 7741703,
+          "price": 0,
+          "reviewScore": 76,
+          "publisherClass": "AAA",
+          "year": 2024
+        }
+      ],
+      "heatTop10Recent": 134802562,
+      "medianRecentCopies": 45460,
+      "medianNote": "mediana z pobranego topu (partial) — realna mediana jest NIŻSZA"
+    },
+    "Psychological Horror": {
+      "tags": [
+        "Psychological Horror"
+      ],
+      "totalAllTime": 11191,
+      "pulled": 2000,
+      "partial": true,
+      "releasesPerYear": {
+        "2003": 1,
+        "2006": 3,
+        "2008": 3,
+        "2009": 8,
+        "2010": 5,
+        "2011": 1,
+        "2012": 9,
+        "2013": 16,
+        "2014": 52,
+        "2015": 82,
+        "2016": 110,
+        "2017": 126,
+        "2018": 110,
+        "2019": 137,
+        "2020": 144,
+        "2021": 128,
+        "2022": 143,
+        "2023": 186,
+        "2024": 233,
+        "2025": 263,
+        "2026": 239
+      },
+      "topRecent": [
+        {
+          "steamId": 1966720,
+          "name": "Lethal Company",
+          "copiesSold": 16860089,
+          "price": 9.99,
+          "reviewScore": 97,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 553850,
+          "name": "HELLDIVERS™ 2",
+          "copiesSold": 13924387,
+          "price": 39.99,
+          "reviewScore": 73,
+          "publisherClass": "AAA",
+          "year": 2024
+        },
+        {
+          "steamId": 4001890,
+          "name": "How to Fish",
+          "copiesSold": 9886724,
+          "price": 7.99,
+          "reviewScore": 96,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 1144200,
+          "name": "Ready or Not",
+          "copiesSold": 9654501,
+          "price": 49.99,
+          "reviewScore": 79,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 1943950,
+          "name": "Escape the Backrooms",
+          "copiesSold": 8789141,
+          "price": 9.99,
+          "reviewScore": 90,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 2835570,
+          "name": "Buckshot Roulette",
+          "copiesSold": 8606058,
+          "price": 2.99,
+          "reviewScore": 95,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 3949040,
+          "name": "RV There Yet?",
+          "copiesSold": 7702255,
+          "price": 7.99,
+          "reviewScore": 90,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 1304930,
+          "name": "The Outlast Trials",
+          "copiesSold": 6480830,
+          "price": 39.99,
+          "reviewScore": 92,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 2050650,
+          "name": "Resident Evil 4",
+          "copiesSold": 6466632,
+          "price": 39.99,
+          "reviewScore": 97,
+          "publisherClass": "AAA",
+          "year": 2023
+        },
+        {
+          "steamId": 2881650,
+          "name": "Content Warning",
+          "copiesSold": 6337895,
+          "price": 7.99,
+          "reviewScore": 94,
+          "publisherClass": "AA",
+          "year": 2024
+        }
+      ],
+      "heatTop10Recent": 94708512,
+      "medianRecentCopies": 33851,
+      "medianNote": "mediana z pobranego topu (partial) — realna mediana jest NIŻSZA"
+    },
+    "City Builder": {
+      "tags": [
+        "City Builder"
+      ],
+      "totalAllTime": 2606,
+      "pulled": 2000,
+      "partial": true,
+      "releasesPerYear": {
+        "2006": 1,
+        "2007": 1,
+        "2008": 8,
+        "2009": 8,
+        "2010": 4,
+        "2011": 3,
+        "2012": 5,
+        "2013": 12,
+        "2014": 20,
+        "2015": 30,
+        "2016": 37,
+        "2017": 42,
+        "2018": 63,
+        "2019": 94,
+        "2020": 93,
+        "2021": 154,
+        "2022": 177,
+        "2023": 229,
+        "2024": 252,
+        "2025": 331,
+        "2026": 435
+      },
+      "topRecent": [
+        {
+          "steamId": 1363080,
+          "name": "Manor Lords",
+          "copiesSold": 3780848,
+          "price": 39.99,
+          "reviewScore": 84,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 949230,
+          "name": "Cities: Skylines II",
+          "copiesSold": 2607451,
+          "price": 49.99,
+          "reviewScore": 56,
+          "publisherClass": "AAA",
+          "year": 2023
+        },
+        {
+          "steamId": 1062090,
+          "name": "Timberborn",
+          "copiesSold": 2177623,
+          "price": 34.99,
+          "reviewScore": 96,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 4025700,
+          "name": "Heartopia",
+          "copiesSold": 2096830,
+          "price": 0,
+          "reviewScore": 69,
+          "publisherClass": "AA",
+          "year": 2026
+        },
+        {
+          "steamId": 1295660,
+          "name": "Sid Meier's Civilization VII",
+          "copiesSold": 1907677,
+          "price": 99.99,
+          "reviewScore": 48,
+          "publisherClass": "AAA",
+          "year": 2025
+        },
+        {
+          "steamId": 2456740,
+          "name": "inZOI",
+          "copiesSold": 1804631,
+          "price": 39.99,
+          "reviewScore": 78,
+          "publisherClass": "AAA",
+          "year": 2025
+        },
+        {
+          "steamId": 1336490,
+          "name": "Against the Storm",
+          "copiesSold": 1768052,
+          "price": 29.99,
+          "reviewScore": 94,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 24010,
+          "name": "Train Simulator Classic",
+          "copiesSold": 1724968,
+          "price": 29.99,
+          "reviewScore": 72,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 2239150,
+          "name": "Thronefall",
+          "copiesSold": 1710744,
+          "price": 12.99,
+          "reviewScore": 96,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 1044720,
+          "name": "Farthest Frontier",
+          "copiesSold": 1629864,
+          "price": 34.99,
+          "reviewScore": 86,
+          "publisherClass": "AA",
+          "year": 2025
+        }
+      ],
+      "heatTop10Recent": 21208688,
+      "medianRecentCopies": 1868,
+      "medianNote": "mediana z pobranego topu (partial) — realna mediana jest NIŻSZA"
+    },
+    "Colony Sim": {
+      "tags": [
+        "Colony Sim"
+      ],
+      "totalAllTime": 1344,
+      "pulled": 1344,
+      "partial": false,
+      "releasesPerYear": {
+        "2008": 5,
+        "2010": 3,
+        "2011": 1,
+        "2012": 1,
+        "2013": 5,
+        "2014": 4,
+        "2015": 13,
+        "2016": 16,
+        "2017": 13,
+        "2018": 22,
+        "2019": 36,
+        "2020": 58,
+        "2021": 98,
+        "2022": 121,
+        "2023": 158,
+        "2024": 149,
+        "2025": 214,
+        "2026": 427
+      },
+      "topRecent": [
+        {
+          "steamId": 1363080,
+          "name": "Manor Lords",
+          "copiesSold": 3780848,
+          "price": 39.99,
+          "reviewScore": 84,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 1062090,
+          "name": "Timberborn",
+          "copiesSold": 2177623,
+          "price": 34.99,
+          "reviewScore": 96,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 1336490,
+          "name": "Against the Storm",
+          "copiesSold": 1768052,
+          "price": 29.99,
+          "reviewScore": 94,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 1044720,
+          "name": "Farthest Frontier",
+          "copiesSold": 1629864,
+          "price": 34.99,
+          "reviewScore": 86,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 2763740,
+          "name": "Revolution Idle",
+          "copiesSold": 1420076,
+          "price": 0,
+          "reviewScore": 87,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 690830,
+          "name": "Foundation",
+          "copiesSold": 1328168,
+          "price": 34.99,
+          "reviewScore": 87,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 784150,
+          "name": "Workers & Resources: Soviet Republic",
+          "copiesSold": 1171329,
+          "price": 39.99,
+          "reviewScore": 91,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 2646460,
+          "name": "Soulmask",
+          "copiesSold": 1027964,
+          "price": 29.99,
+          "reviewScore": 77,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 1601580,
+          "name": "Frostpunk 2",
+          "copiesSold": 1010837,
+          "price": 44.99,
+          "reviewScore": 75,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 1272320,
+          "name": "Diplomacy is Not an Option",
+          "copiesSold": 1000399,
+          "price": 29.99,
+          "reviewScore": 86,
+          "publisherClass": "Indie",
+          "year": 2024
+        }
+      ],
+      "heatTop10Recent": 16315160,
+      "medianRecentCopies": 745,
+      "medianNote": "mediana z pełnego zbioru taga"
+    },
+    "Farming Sim": {
+      "tags": [
+        "Farming Sim"
+      ],
+      "totalAllTime": 1726,
+      "pulled": 1726,
+      "partial": false,
+      "releasesPerYear": {
+        "2008": 1,
+        "2009": 1,
+        "2010": 4,
+        "2011": 1,
+        "2013": 4,
+        "2014": 6,
+        "2015": 6,
+        "2016": 11,
+        "2017": 12,
+        "2018": 15,
+        "2019": 26,
+        "2020": 56,
+        "2021": 94,
+        "2022": 130,
+        "2023": 190,
+        "2024": 235,
+        "2025": 370,
+        "2026": 564
+      },
+      "topRecent": [
+        {
+          "steamId": 1868140,
+          "name": "DAVE THE DIVER",
+          "copiesSold": 7547688,
+          "price": 19.99,
+          "reviewScore": 96,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 2707930,
+          "name": "Palia",
+          "copiesSold": 4521152,
+          "price": 0,
+          "reviewScore": 86,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 1119730,
+          "name": "Ranch Simulator: Build, Hunt, Farm",
+          "copiesSold": 2800577,
+          "price": 24.99,
+          "reviewScore": 79,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 2300320,
+          "name": "Farming Simulator 25",
+          "copiesSold": 2435957,
+          "price": 24.99,
+          "reviewScore": 88,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 1062090,
+          "name": "Timberborn",
+          "copiesSold": 2177623,
+          "price": 34.99,
+          "reviewScore": 96,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 1062520,
+          "name": "Dinkum",
+          "copiesSold": 1739115,
+          "price": 19.99,
+          "reviewScore": 92,
+          "publisherClass": "AAA",
+          "year": 2025
+        },
+        {
+          "steamId": 1432860,
+          "name": "Sun Haven",
+          "copiesSold": 1262474,
+          "price": 24.99,
+          "reviewScore": 80,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 1084600,
+          "name": "My Time at Sandrock",
+          "copiesSold": 1201016,
+          "price": 39.99,
+          "reviewScore": 88,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 2060160,
+          "name": "The Farmer Was Replaced",
+          "copiesSold": 1133278,
+          "price": 9.99,
+          "reviewScore": 96,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 1401590,
+          "name": "Disney Dreamlight Valley",
+          "copiesSold": 1104640,
+          "price": 39.99,
+          "reviewScore": 92,
+          "publisherClass": "AA",
+          "year": 2023
+        }
+      ],
+      "heatTop10Recent": 25923520,
+      "medianRecentCopies": 486,
+      "medianNote": "mediana z pełnego zbioru taga"
+    },
+    "Automation": {
+      "tags": [
+        "Automation"
+      ],
+      "totalAllTime": 2690,
+      "pulled": 2000,
+      "partial": true,
+      "releasesPerYear": {
+        "2006": 1,
+        "2011": 1,
+        "2014": 1,
+        "2015": 13,
+        "2016": 7,
+        "2017": 7,
+        "2018": 7,
+        "2019": 22,
+        "2020": 43,
+        "2021": 83,
+        "2022": 119,
+        "2023": 135,
+        "2024": 209,
+        "2025": 338,
+        "2026": 1014
+      },
+      "topRecent": [
+        {
+          "steamId": 1623730,
+          "name": "Palworld",
+          "copiesSold": 21208152,
+          "price": 29.99,
+          "reviewScore": 95,
+          "publisherClass": "AA",
+          "year": 2026
+        },
+        {
+          "steamId": 3164500,
+          "name": "Schedule I",
+          "copiesSold": 9134421,
+          "price": 19.99,
+          "reviewScore": 98,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 526870,
+          "name": "Satisfactory",
+          "copiesSold": 7829000,
+          "price": 39.99,
+          "reviewScore": 97,
+          "publisherClass": "AAA",
+          "year": 2024
+        },
+        {
+          "steamId": 1284190,
+          "name": "The Planet Crafter",
+          "copiesSold": 2600302,
+          "price": 23.99,
+          "reviewScore": 96,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 1169040,
+          "name": "Necesse",
+          "copiesSold": 2328283,
+          "price": 14.99,
+          "reviewScore": 93,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 1062090,
+          "name": "Timberborn",
+          "copiesSold": 2177623,
+          "price": 34.99,
+          "reviewScore": 96,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 2763740,
+          "name": "Revolution Idle",
+          "copiesSold": 1420076,
+          "price": 0,
+          "reviewScore": 87,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 5335510,
+          "name": "Moon Sweepers",
+          "copiesSold": 1399864,
+          "price": 8.99,
+          "reviewScore": 84,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 3606890,
+          "name": "Upload Labs",
+          "copiesSold": 1162366,
+          "price": 0,
+          "reviewScore": 91,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 2060160,
+          "name": "The Farmer Was Replaced",
+          "copiesSold": 1133278,
+          "price": 9.99,
+          "reviewScore": 96,
+          "publisherClass": "Indie",
+          "year": 2025
+        }
+      ],
+      "heatTop10Recent": 50393365,
+      "medianRecentCopies": 721,
+      "medianNote": "mediana z pobranego topu (partial) — realna mediana jest NIŻSZA"
+    },
+    "Idler": {
+      "tags": [
+        "Idler"
+      ],
+      "totalAllTime": 5472,
+      "pulled": 2000,
+      "partial": true,
+      "releasesPerYear": {
+        "2014": 1,
+        "2015": 10,
+        "2016": 10,
+        "2017": 26,
+        "2018": 21,
+        "2019": 21,
+        "2020": 38,
+        "2021": 106,
+        "2022": 131,
+        "2023": 148,
+        "2024": 229,
+        "2025": 384,
+        "2026": 875
+      },
+      "topRecent": [
+        {
+          "steamId": 2923300,
+          "name": "Banana",
+          "copiesSold": 42117703,
+          "price": 0,
+          "reviewScore": 82,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 3419430,
+          "name": "Bongo Cat",
+          "copiesSold": 13830868,
+          "price": 0,
+          "reviewScore": 97,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 1476970,
+          "name": "IdleOn - The Incremental MMO",
+          "copiesSold": 4691769,
+          "price": 0,
+          "reviewScore": 77,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 3678970,
+          "name": "TBH: Task Bar Hero",
+          "copiesSold": 3566691,
+          "price": 0,
+          "reviewScore": 62,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 3948120,
+          "name": "Scritchy Scratchy",
+          "copiesSold": 1587685,
+          "price": 6.99,
+          "reviewScore": 95,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 2763740,
+          "name": "Revolution Idle",
+          "copiesSold": 1420076,
+          "price": 0,
+          "reviewScore": 87,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 3606890,
+          "name": "Upload Labs",
+          "copiesSold": 1162366,
+          "price": 0,
+          "reviewScore": 91,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 1013320,
+          "name": "Firestone – Idle Clicker Online RPG",
+          "copiesSold": 1146873,
+          "price": 0,
+          "reviewScore": 77,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 2060160,
+          "name": "The Farmer Was Replaced",
+          "copiesSold": 1133278,
+          "price": 9.99,
+          "reviewScore": 96,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 2471100,
+          "name": "Unnamed Space Idle",
+          "copiesSold": 850715,
+          "price": 0,
+          "reviewScore": 93,
+          "publisherClass": "Indie",
+          "year": 2023
+        }
+      ],
+      "heatTop10Recent": 71508024,
+      "medianRecentCopies": 3806,
+      "medianNote": "mediana z pobranego topu (partial) — realna mediana jest NIŻSZA"
+    },
+    "Tower Defense": {
+      "tags": [
+        "Tower Defense"
+      ],
+      "totalAllTime": 3647,
+      "pulled": 2000,
+      "partial": true,
+      "releasesPerYear": {
+        "2008": 2,
+        "2009": 4,
+        "2010": 2,
+        "2011": 13,
+        "2012": 11,
+        "2013": 20,
+        "2014": 49,
+        "2015": 48,
+        "2016": 90,
+        "2017": 85,
+        "2018": 77,
+        "2019": 75,
+        "2020": 96,
+        "2021": 124,
+        "2022": 131,
+        "2023": 173,
+        "2024": 282,
+        "2025": 271,
+        "2026": 447
+      },
+      "topRecent": [
+        {
+          "steamId": 251570,
+          "name": "7 Days to Die",
+          "copiesSold": 15935103,
+          "price": 44.99,
+          "reviewScore": 87,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 2239150,
+          "name": "Thronefall",
+          "copiesSold": 1710744,
+          "price": 12.99,
+          "reviewScore": 96,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 1272320,
+          "name": "Diplomacy is Not an Option",
+          "copiesSold": 1000399,
+          "price": 29.99,
+          "reviewScore": 86,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 1465460,
+          "name": "Infection Free Zone",
+          "copiesSold": 938498,
+          "price": 24.99,
+          "reviewScore": 81,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 2140020,
+          "name": "Stronghold: Definitive Edition",
+          "copiesSold": 782576,
+          "price": 14.99,
+          "reviewScore": 87,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 2187290,
+          "name": "Wall World",
+          "copiesSold": 742706,
+          "price": 6.99,
+          "reviewScore": 90,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 1105670,
+          "name": "The Last Spell",
+          "copiesSold": 719756,
+          "price": 24.99,
+          "reviewScore": 91,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 2849080,
+          "name": "Kingdom Rush 5: Alliance TD",
+          "copiesSold": 700283,
+          "price": 19.99,
+          "reviewScore": 88,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 1197260,
+          "name": "The Perfect Tower II",
+          "copiesSold": 681939,
+          "price": 0,
+          "reviewScore": 86,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 2753900,
+          "name": "The King is Watching",
+          "copiesSold": 678809,
+          "price": 14.99,
+          "reviewScore": 89,
+          "publisherClass": "AA",
+          "year": 2025
+        }
+      ],
+      "heatTop10Recent": 23890813,
+      "medianRecentCopies": 664,
+      "medianNote": "mediana z pobranego topu (partial) — realna mediana jest NIŻSZA"
+    },
+    "4X": {
+      "tags": [
+        "4X"
+      ],
+      "totalAllTime": 711,
+      "pulled": 711,
+      "partial": false,
+      "releasesPerYear": {
+        "2006": 5,
+        "2007": 3,
+        "2008": 2,
+        "2009": 4,
+        "2010": 7,
+        "2011": 4,
+        "2012": 7,
+        "2013": 8,
+        "2014": 17,
+        "2015": 24,
+        "2016": 19,
+        "2017": 25,
+        "2018": 23,
+        "2019": 33,
+        "2020": 29,
+        "2021": 51,
+        "2022": 54,
+        "2023": 80,
+        "2024": 80,
+        "2025": 88,
+        "2026": 148
+      },
+      "topRecent": [
+        {
+          "steamId": 1363080,
+          "name": "Manor Lords",
+          "copiesSold": 3780848,
+          "price": 39.99,
+          "reviewScore": 84,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 1295660,
+          "name": "Sid Meier's Civilization VII",
+          "copiesSold": 1907677,
+          "price": 99.99,
+          "reviewScore": 48,
+          "publisherClass": "AAA",
+          "year": 2025
+        },
+        {
+          "steamId": 1336490,
+          "name": "Against the Storm",
+          "copiesSold": 1768052,
+          "price": 29.99,
+          "reviewScore": 94,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 1044720,
+          "name": "Farthest Frontier",
+          "copiesSold": 1629864,
+          "price": 34.99,
+          "reviewScore": 86,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 3105440,
+          "name": "Heroes of Might and Magic: Olden Era",
+          "copiesSold": 1280489,
+          "price": 39.99,
+          "reviewScore": 88,
+          "publisherClass": "AA",
+          "year": 2026
+        },
+        {
+          "steamId": 784150,
+          "name": "Workers & Resources: Soviet Republic",
+          "copiesSold": 1171329,
+          "price": 39.99,
+          "reviewScore": 91,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 1669000,
+          "name": "Age of Wonders 4",
+          "copiesSold": 1134585,
+          "price": 49.99,
+          "reviewScore": 81,
+          "publisherClass": "AAA",
+          "year": 2023
+        },
+        {
+          "steamId": 1601580,
+          "name": "Frostpunk 2",
+          "copiesSold": 1010837,
+          "price": 44.99,
+          "reviewScore": 75,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 463530,
+          "name": "Empires of the Undergrowth",
+          "copiesSold": 950962,
+          "price": 29.99,
+          "reviewScore": 94,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 867210,
+          "name": "Songs of Conquest",
+          "copiesSold": 785886,
+          "price": 29.99,
+          "reviewScore": 86,
+          "publisherClass": "AAA",
+          "year": 2024
+        }
+      ],
+      "heatTop10Recent": 15420529,
+      "medianRecentCopies": 689,
+      "medianNote": "mediana z pełnego zbioru taga"
+    },
+    "Grand Strategy": {
+      "tags": [
+        "Grand Strategy"
+      ],
+      "totalAllTime": 1423,
+      "pulled": 1423,
+      "partial": false,
+      "releasesPerYear": {
+        "2006": 2,
+        "2007": 5,
+        "2008": 2,
+        "2009": 11,
+        "2010": 13,
+        "2011": 8,
+        "2012": 11,
+        "2013": 6,
+        "2014": 25,
+        "2015": 28,
+        "2016": 34,
+        "2017": 43,
+        "2018": 37,
+        "2019": 54,
+        "2020": 103,
+        "2021": 95,
+        "2022": 117,
+        "2023": 132,
+        "2024": 164,
+        "2025": 193,
+        "2026": 340
+      },
+      "topRecent": [
+        {
+          "steamId": 1363080,
+          "name": "Manor Lords",
+          "copiesSold": 3780848,
+          "price": 39.99,
+          "reviewScore": 84,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 1295660,
+          "name": "Sid Meier's Civilization VII",
+          "copiesSold": 1907677,
+          "price": 99.99,
+          "reviewScore": 48,
+          "publisherClass": "AAA",
+          "year": 2025
+        },
+        {
+          "steamId": 1336490,
+          "name": "Against the Storm",
+          "copiesSold": 1768052,
+          "price": 29.99,
+          "reviewScore": 94,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 2763740,
+          "name": "Revolution Idle",
+          "copiesSold": 1420076,
+          "price": 0,
+          "reviewScore": 87,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 3105440,
+          "name": "Heroes of Might and Magic: Olden Era",
+          "copiesSold": 1280489,
+          "price": 39.99,
+          "reviewScore": 88,
+          "publisherClass": "AA",
+          "year": 2026
+        },
+        {
+          "steamId": 784150,
+          "name": "Workers & Resources: Soviet Republic",
+          "copiesSold": 1171329,
+          "price": 39.99,
+          "reviewScore": 91,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 1669000,
+          "name": "Age of Wonders 4",
+          "copiesSold": 1134585,
+          "price": 49.99,
+          "reviewScore": 81,
+          "publisherClass": "AAA",
+          "year": 2023
+        },
+        {
+          "steamId": 463530,
+          "name": "Empires of the Undergrowth",
+          "copiesSold": 950962,
+          "price": 29.99,
+          "reviewScore": 94,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 3450310,
+          "name": "Europa Universalis V",
+          "copiesSold": 711094,
+          "price": 59.99,
+          "reviewScore": 65,
+          "publisherClass": "AAA",
+          "year": 2025
+        },
+        {
+          "steamId": 3556750,
+          "name": "Warhammer 40,000: Dawn of War - Definitive Edition",
+          "copiesSold": 704072,
+          "price": 29.99,
+          "reviewScore": 86,
+          "publisherClass": "AA",
+          "year": 2025
+        }
+      ],
+      "heatTop10Recent": 14829184,
+      "medianRecentCopies": 466,
+      "medianNote": "mediana z pełnego zbioru taga"
+    },
+    "CRPG": {
+      "tags": [
+        "CRPG"
+      ],
+      "totalAllTime": 1943,
+      "pulled": 1943,
+      "partial": false,
+      "releasesPerYear": {
+        "2009": 4,
+        "2010": 1,
+        "2011": 8,
+        "2012": 7,
+        "2013": 13,
+        "2014": 19,
+        "2015": 21,
+        "2016": 28,
+        "2017": 38,
+        "2018": 39,
+        "2019": 35,
+        "2020": 96,
+        "2021": 158,
+        "2022": 218,
+        "2023": 232,
+        "2024": 308,
+        "2025": 310,
+        "2026": 408
+      },
+      "topRecent": [
+        {
+          "steamId": 1086940,
+          "name": "Baldur's Gate 3",
+          "copiesSold": 17654667,
+          "price": 59.99,
+          "reviewScore": 97,
+          "publisherClass": "AAA",
+          "year": 2023
+        },
+        {
+          "steamId": 2349820,
+          "name": "Hero's Land",
+          "copiesSold": 2201184,
+          "price": 0,
+          "reviewScore": 55,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 2186680,
+          "name": "Warhammer 40,000: Rogue Trader",
+          "copiesSold": 1671015,
+          "price": 49.99,
+          "reviewScore": 88,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 1940340,
+          "name": "Darkest Dungeon® II",
+          "copiesSold": 1221852,
+          "price": 39.99,
+          "reviewScore": 75,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 1989270,
+          "name": "Slay the Princess — The Pristine Cut",
+          "copiesSold": 957796,
+          "price": 17.99,
+          "reviewScore": 97,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 1416920,
+          "name": "Chinese Online Game",
+          "copiesSold": 923817,
+          "price": 9.99,
+          "reviewScore": 86,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 1331550,
+          "name": "Big Ambitions",
+          "copiesSold": 922489,
+          "price": 25.99,
+          "reviewScore": 92,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 1535560,
+          "name": "Farmer Against Potatoes Idle",
+          "copiesSold": 801604,
+          "price": 0,
+          "reviewScore": 95,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 1845910,
+          "name": "Dragon Age™: The Veilguard",
+          "copiesSold": 768997,
+          "price": 59.99,
+          "reviewScore": 68,
+          "publisherClass": "AAA",
+          "year": 2024
+        },
+        {
+          "steamId": 3061570,
+          "name": "Persona5: The Phantom X",
+          "copiesSold": 757035,
+          "price": 0,
+          "reviewScore": 52,
+          "publisherClass": "AAA",
+          "year": 2025
+        }
+      ],
+      "heatTop10Recent": 27880456,
+      "medianRecentCopies": 445,
+      "medianNote": "mediana z pełnego zbioru taga"
+    },
+    "Action RPG": {
+      "tags": [
+        "Action RPG"
+      ],
+      "totalAllTime": 7015,
+      "pulled": 2000,
+      "partial": true,
+      "releasesPerYear": {
+        "2006": 3,
+        "2007": 10,
+        "2008": 8,
+        "2009": 14,
+        "2010": 13,
+        "2011": 16,
+        "2012": 21,
+        "2013": 17,
+        "2014": 58,
+        "2015": 54,
+        "2016": 64,
+        "2017": 56,
+        "2018": 77,
+        "2019": 63,
+        "2020": 97,
+        "2021": 135,
+        "2022": 170,
+        "2023": 231,
+        "2024": 276,
+        "2025": 283,
+        "2026": 334
+      },
+      "topRecent": [
+        {
+          "steamId": 2358720,
+          "name": "Black Myth: Wukong",
+          "copiesSold": 14775339,
+          "price": 59.99,
+          "reviewScore": 96,
+          "publisherClass": "AAA",
+          "year": 2024
+        },
+        {
+          "steamId": 990080,
+          "name": "Hogwarts Legacy",
+          "copiesSold": 10916853,
+          "price": 59.99,
+          "reviewScore": 90,
+          "publisherClass": "AAA",
+          "year": 2023
+        },
+        {
+          "steamId": 3564740,
+          "name": "Where Winds Meet",
+          "copiesSold": 8587652,
+          "price": 0,
+          "reviewScore": 86,
+          "publisherClass": "AAA",
+          "year": 2025
+        },
+        {
+          "steamId": 2694490,
+          "name": "Path of Exile 2",
+          "copiesSold": 7741703,
+          "price": 0,
+          "reviewScore": 76,
+          "publisherClass": "AAA",
+          "year": 2024
+        },
+        {
+          "steamId": 1468810,
+          "name": "鬼谷八荒 Tale of Immortal",
+          "copiesSold": 6790865,
+          "price": 19.99,
+          "reviewScore": 56,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 2074920,
+          "name": "The First Descendant",
+          "copiesSold": 6544869,
+          "price": 0,
+          "reviewScore": 57,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 2246340,
+          "name": "Monster Hunter Wilds",
+          "copiesSold": 5971486,
+          "price": 39.99,
+          "reviewScore": 50,
+          "publisherClass": "AAA",
+          "year": 2025
+        },
+        {
+          "steamId": 1203620,
+          "name": "Enshrouded",
+          "copiesSold": 5684899,
+          "price": 39.99,
+          "reviewScore": 87,
+          "publisherClass": "AA",
+          "year": 2026
+        },
+        {
+          "steamId": 1903340,
+          "name": "Clair Obscur: Expedition 33",
+          "copiesSold": 4795055,
+          "price": 49.99,
+          "reviewScore": 95,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 1364780,
+          "name": "Street Fighter™ 6",
+          "copiesSold": 4344352,
+          "price": 39.99,
+          "reviewScore": 81,
+          "publisherClass": "AAA",
+          "year": 2023
+        }
+      ],
+      "heatTop10Recent": 76153073,
+      "medianRecentCopies": 16914,
+      "medianNote": "mediana z pobranego topu (partial) — realna mediana jest NIŻSZA"
+    },
+    "Extraction Shooter": {
+      "tags": [
+        "Extraction Shooter"
+      ],
+      "totalAllTime": 140,
+      "pulled": 140,
+      "partial": false,
+      "releasesPerYear": {
+        "2019": 2,
+        "2021": 1,
+        "2022": 5,
+        "2023": 5,
+        "2024": 19,
+        "2025": 36,
+        "2026": 72
+      },
+      "topRecent": [
+        {
+          "steamId": 2507950,
+          "name": "Delta Force",
+          "copiesSold": 21215727,
+          "price": 0,
+          "reviewScore": 58,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 553850,
+          "name": "HELLDIVERS™ 2",
+          "copiesSold": 13924387,
+          "price": 39.99,
+          "reviewScore": 73,
+          "publisherClass": "AAA",
+          "year": 2024
+        },
+        {
+          "steamId": 1808500,
+          "name": "ARC Raiders",
+          "copiesSold": 9529336,
+          "price": 39.99,
+          "reviewScore": 82,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 3659280,
+          "name": "Off The Grid",
+          "copiesSold": 7397961,
+          "price": 0,
+          "reviewScore": 55,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 4262460,
+          "name": "ROB RUN",
+          "copiesSold": 6560729,
+          "price": 0,
+          "reviewScore": 50,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 2016590,
+          "name": "Dark and Darker",
+          "copiesSold": 6303904,
+          "price": 0,
+          "reviewScore": 60,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 2073620,
+          "name": "Arena Breakout: Infinite",
+          "copiesSold": 5217064,
+          "price": 0,
+          "reviewScore": 74,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 3167020,
+          "name": "Escape From Duckov",
+          "copiesSold": 4511393,
+          "price": 17.99,
+          "reviewScore": 85,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 2479810,
+          "name": "Gray Zone Warfare",
+          "copiesSold": 1688347,
+          "price": 39.99,
+          "reviewScore": 72,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 3124540,
+          "name": "Far Far West",
+          "copiesSold": 1521181,
+          "price": 19.99,
+          "reviewScore": 96,
+          "publisherClass": "AA",
+          "year": 2026
+        }
+      ],
+      "heatTop10Recent": 77870029,
+      "medianRecentCopies": 3905,
+      "medianNote": "mediana z pełnego zbioru taga"
+    },
+    "Boomer Shooter": {
+      "tags": [
+        "Boomer Shooter"
+      ],
+      "totalAllTime": 883,
+      "pulled": 883,
+      "partial": false,
+      "releasesPerYear": {
+        "2007": 7,
+        "2009": 6,
+        "2010": 2,
+        "2011": 2,
+        "2012": 4,
+        "2013": 4,
+        "2014": 11,
+        "2015": 5,
+        "2016": 7,
+        "2017": 12,
+        "2018": 17,
+        "2019": 14,
+        "2020": 18,
+        "2021": 15,
+        "2022": 29,
+        "2023": 46,
+        "2024": 171,
+        "2025": 235,
+        "2026": 278
+      },
+      "topRecent": [
+        {
+          "steamId": 2386720,
+          "name": "STRAFTAT",
+          "copiesSold": 1807602,
+          "price": 0,
+          "reviewScore": 96,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 3017860,
+          "name": "DOOM: The Dark Ages",
+          "copiesSold": 1064895,
+          "price": 49.99,
+          "reviewScore": 89,
+          "publisherClass": "AAA",
+          "year": 2025
+        },
+        {
+          "steamId": 2005010,
+          "name": "Warhammer 40,000: Boltgun",
+          "copiesSold": 909189,
+          "price": 21.99,
+          "reviewScore": 89,
+          "publisherClass": "AAA",
+          "year": 2023
+        },
+        {
+          "steamId": 1164940,
+          "name": "Trepang2",
+          "copiesSold": 706962,
+          "price": 29.99,
+          "reviewScore": 93,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 2416450,
+          "name": "MOUSE: P.I. For Hire",
+          "copiesSold": 562870,
+          "price": 29.99,
+          "reviewScore": 94,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 1494810,
+          "name": "Mortal Sin",
+          "copiesSold": 328359,
+          "price": 24.99,
+          "reviewScore": 94,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 3533730,
+          "name": "Warhammer 40,000: Boltgun - Words of Vengeance",
+          "copiesSold": 233695,
+          "price": 0,
+          "reviewScore": 88,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 3191050,
+          "name": "BRAZILIAN DRUG DEALER 3: I OPENED A PORTAL TO HELL IN THE FAVELA TRYING TO REVIVE MIT AIA I NEED TO CLOSE IT",
+          "copiesSold": 201806,
+          "price": 4.99,
+          "reviewScore": 98,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 2111190,
+          "name": "MULLET MADJACK",
+          "copiesSold": 185591,
+          "price": 19.99,
+          "reviewScore": 98,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 2206270,
+          "name": "Vampire Hunters",
+          "copiesSold": 178570,
+          "price": 14.99,
+          "reviewScore": 90,
+          "publisherClass": "Indie",
+          "year": 2024
+        }
+      ],
+      "heatTop10Recent": 6179539,
+      "medianRecentCopies": 345,
+      "medianNote": "mediana z pełnego zbioru taga"
+    },
+    "Cozy": {
+      "tags": [
+        "Cozy"
+      ],
+      "totalAllTime": 3969,
+      "pulled": 2000,
+      "partial": true,
+      "releasesPerYear": {
+        "2013": 1,
+        "2014": 2,
+        "2015": 4,
+        "2016": 2,
+        "2017": 12,
+        "2018": 20,
+        "2019": 19,
+        "2020": 25,
+        "2021": 39,
+        "2022": 78,
+        "2023": 122,
+        "2024": 266,
+        "2025": 423,
+        "2026": 986
+      },
+      "topRecent": [
+        {
+          "steamId": 2707930,
+          "name": "Palia",
+          "copiesSold": 4521152,
+          "price": 0,
+          "reviewScore": 86,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 2977660,
+          "name": "Cats",
+          "copiesSold": 3165966,
+          "price": 0,
+          "reviewScore": 80,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 2325290,
+          "name": "Sky: Children of the Light",
+          "copiesSold": 2959013,
+          "price": 0,
+          "reviewScore": 87,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 4025700,
+          "name": "Heartopia",
+          "copiesSold": 2096830,
+          "price": 0,
+          "reviewScore": 69,
+          "publisherClass": "AA",
+          "year": 2026
+        },
+        {
+          "steamId": 2827560,
+          "name": "100 Romantic Cats",
+          "copiesSold": 1519423,
+          "price": 0,
+          "reviewScore": 95,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 3146520,
+          "name": "WEBFISHING",
+          "copiesSold": 1395700,
+          "price": 4.99,
+          "reviewScore": 97,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 2198150,
+          "name": "Tiny Glade",
+          "copiesSold": 1381408,
+          "price": 14.99,
+          "reviewScore": 97,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 2932930,
+          "name": "100 Korea Cats",
+          "copiesSold": 1180582,
+          "price": 0,
+          "reviewScore": 95,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 1118520,
+          "name": "Paralives",
+          "copiesSold": 1075563,
+          "price": 39.99,
+          "reviewScore": 90,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 4019220,
+          "name": "Dressmaker",
+          "copiesSold": 1017550,
+          "price": 14.99,
+          "reviewScore": 99,
+          "publisherClass": "Indie",
+          "year": 2026
+        }
+      ],
+      "heatTop10Recent": 20313187,
+      "medianRecentCopies": 1976,
+      "medianNote": "mediana z pobranego topu (partial) — realna mediana jest NIŻSZA"
+    },
+    "Puzzle": {
+      "tags": [
+        "Puzzle"
+      ],
+      "totalAllTime": 28574,
+      "pulled": 2000,
+      "partial": true,
+      "releasesPerYear": {
+        "2006": 4,
+        "2007": 10,
+        "2008": 15,
+        "2009": 41,
+        "2010": 21,
+        "2011": 25,
+        "2012": 55,
+        "2013": 69,
+        "2014": 98,
+        "2015": 96,
+        "2016": 107,
+        "2017": 107,
+        "2018": 98,
+        "2019": 114,
+        "2020": 145,
+        "2021": 132,
+        "2022": 147,
+        "2023": 156,
+        "2024": 184,
+        "2025": 183,
+        "2026": 191
+      },
+      "topRecent": [
+        {
+          "steamId": 990080,
+          "name": "Hogwarts Legacy",
+          "copiesSold": 10916853,
+          "price": 59.99,
+          "reviewScore": 90,
+          "publisherClass": "AAA",
+          "year": 2023
+        },
+        {
+          "steamId": 2835570,
+          "name": "Buckshot Roulette",
+          "copiesSold": 8606058,
+          "price": 2.99,
+          "reviewScore": 95,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 3097560,
+          "name": "Liar's Bar",
+          "copiesSold": 8125210,
+          "price": 6.99,
+          "reviewScore": 89,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 3478870,
+          "name": "GeoGuessr Steam Edition",
+          "copiesSold": 4697613,
+          "price": 0,
+          "reviewScore": 71,
+          "publisherClass": "Indie",
+          "year": 2025
+        },
+        {
+          "steamId": 2325290,
+          "name": "Sky: Children of the Light",
+          "copiesSold": 2959013,
+          "price": 0,
+          "reviewScore": 87,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 2527500,
+          "name": "MiSide",
+          "copiesSold": 2773052,
+          "price": 14.99,
+          "reviewScore": 98,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 668580,
+          "name": "Atomic Heart",
+          "copiesSold": 2156173,
+          "price": 59.99,
+          "reviewScore": 81,
+          "publisherClass": "AAA",
+          "year": 2023
+        },
+        {
+          "steamId": 1478500,
+          "name": "Big Walk",
+          "copiesSold": 2029048,
+          "price": 19.99,
+          "reviewScore": 95,
+          "publisherClass": "AA",
+          "year": 2026
+        },
+        {
+          "steamId": 4197610,
+          "name": "Librarian: Tidy Up the Arcane Library!",
+          "copiesSold": 1828837,
+          "price": 5.99,
+          "reviewScore": 95,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 2296990,
+          "name": "We Were Here Expeditions: The FriendShip",
+          "copiesSold": 1688428,
+          "price": 3.99,
+          "reviewScore": 90,
+          "publisherClass": "Indie",
+          "year": 2023
+        }
+      ],
+      "heatTop10Recent": 45780285,
+      "medianRecentCopies": 42285,
+      "medianNote": "mediana z pobranego topu (partial) — realna mediana jest NIŻSZA"
+    },
+    "2D Platformer": {
+      "tags": [
+        "2D Platformer"
+      ],
+      "totalAllTime": 12117,
+      "pulled": 2000,
+      "partial": true,
+      "releasesPerYear": {
+        "2006": 1,
+        "2009": 2,
+        "2010": 3,
+        "2011": 4,
+        "2012": 10,
+        "2013": 15,
+        "2014": 18,
+        "2015": 38,
+        "2016": 41,
+        "2017": 43,
+        "2018": 50,
+        "2019": 53,
+        "2020": 126,
+        "2021": 194,
+        "2022": 256,
+        "2023": 241,
+        "2024": 268,
+        "2025": 296,
+        "2026": 341
+      },
+      "topRecent": [
+        {
+          "steamId": 2349820,
+          "name": "Hero's Land",
+          "copiesSold": 2201184,
+          "price": 0,
+          "reviewScore": 55,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 673750,
+          "name": "Super Bunny Man",
+          "copiesSold": 1999271,
+          "price": 14.99,
+          "reviewScore": 85,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 1189490,
+          "name": "觅长生",
+          "copiesSold": 1691770,
+          "price": 14.99,
+          "reviewScore": 93,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 2273430,
+          "name": "BlazBlue Entropy Effect",
+          "copiesSold": 1486565,
+          "price": 19.99,
+          "reviewScore": 94,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 3609080,
+          "name": "StarSavior",
+          "copiesSold": 1259467,
+          "price": 0,
+          "reviewScore": 64,
+          "publisherClass": "Indie",
+          "year": 2026
+        },
+        {
+          "steamId": 2231450,
+          "name": "Pizza Tower",
+          "copiesSold": 938365,
+          "price": 19.99,
+          "reviewScore": 98,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 1416920,
+          "name": "Chinese Online Game",
+          "copiesSold": 923817,
+          "price": 9.99,
+          "reviewScore": 86,
+          "publisherClass": "Indie",
+          "year": 2024
+        },
+        {
+          "steamId": 1607680,
+          "name": "Bread & Fred",
+          "copiesSold": 857429,
+          "price": 14.99,
+          "reviewScore": 77,
+          "publisherClass": "Indie",
+          "year": 2023
+        },
+        {
+          "steamId": 2114740,
+          "name": "Blasphemous 2",
+          "copiesSold": 772476,
+          "price": 29.99,
+          "reviewScore": 91,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 1740720,
+          "name": "Have a Nice Death",
+          "copiesSold": 637241,
+          "price": 24.99,
+          "reviewScore": 86,
+          "publisherClass": "AA",
+          "year": 2023
+        }
+      ],
+      "heatTop10Recent": 12767585,
+      "medianRecentCopies": 4749,
+      "medianNote": "mediana z pobranego topu (partial) — realna mediana jest NIŻSZA"
+    },
+    "Online Co-Op": {
+      "tags": [
+        "Online Co-Op"
+      ],
+      "totalAllTime": 6527,
+      "pulled": 2000,
+      "partial": true,
+      "releasesPerYear": {
+        "2004": 1,
+        "2006": 2,
+        "2007": 2,
+        "2008": 4,
+        "2009": 15,
+        "2010": 9,
+        "2011": 25,
+        "2012": 28,
+        "2013": 40,
+        "2014": 47,
+        "2015": 43,
+        "2016": 58,
+        "2017": 76,
+        "2018": 72,
+        "2019": 94,
+        "2020": 115,
+        "2021": 112,
+        "2022": 121,
+        "2023": 206,
+        "2024": 226,
+        "2025": 309,
+        "2026": 394
+      },
+      "topRecent": [
+        {
+          "steamId": 2767030,
+          "name": "Marvel Rivals",
+          "copiesSold": 29248167,
+          "price": 0,
+          "reviewScore": 75,
+          "publisherClass": "AAA",
+          "year": 2024
+        },
+        {
+          "steamId": 3241660,
+          "name": "R.E.P.O.",
+          "copiesSold": 22291903,
+          "price": 9.99,
+          "reviewScore": 96,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 2507950,
+          "name": "Delta Force",
+          "copiesSold": 21215727,
+          "price": 0,
+          "reviewScore": 58,
+          "publisherClass": "AA",
+          "year": 2024
+        },
+        {
+          "steamId": 1623730,
+          "name": "Palworld",
+          "copiesSold": 21208152,
+          "price": 29.99,
+          "reviewScore": 95,
+          "publisherClass": "AA",
+          "year": 2026
+        },
+        {
+          "steamId": 3527290,
+          "name": "PEAK",
+          "copiesSold": 20657101,
+          "price": 7.99,
+          "reviewScore": 95,
+          "publisherClass": "AA",
+          "year": 2025
+        },
+        {
+          "steamId": 2357570,
+          "name": "Overwatch®",
+          "copiesSold": 20077181,
+          "price": 0,
+          "reviewScore": 33,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 2073850,
+          "name": "THE FINALS",
+          "copiesSold": 19177353,
+          "price": 0,
+          "reviewScore": 78,
+          "publisherClass": "AA",
+          "year": 2023
+        },
+        {
+          "steamId": 1086940,
+          "name": "Baldur's Gate 3",
+          "copiesSold": 17654667,
+          "price": 59.99,
+          "reviewScore": 97,
+          "publisherClass": "AAA",
+          "year": 2023
+        },
+        {
+          "steamId": 892970,
+          "name": "Valheim",
+          "copiesSold": 17471206,
+          "price": 29.99,
+          "reviewScore": 94,
+          "publisherClass": "AAA",
+          "year": 2026
+        },
+        {
+          "steamId": 1966720,
+          "name": "Lethal Company",
+          "copiesSold": 16860089,
+          "price": 9.99,
+          "reviewScore": 97,
+          "publisherClass": "AA",
+          "year": 2023
+        }
+      ],
+      "heatTop10Recent": 205861546,
+      "medianRecentCopies": 59122,
+      "medianNote": "mediana z pobranego topu (partial) — realna mediana jest NIŻSZA"
+    }
+  },
+  "overallTopByYear": {
+    "2023": [
+      {
+        "steamId": 714010,
+        "name": "Aimlabs",
+        "copiesSold": 29362043,
+        "price": 0,
+        "reviewScore": 91,
+        "publisherClass": "Indie",
+        "year": 2023
+      },
+      {
+        "steamId": 2357570,
+        "name": "Overwatch®",
+        "copiesSold": 20077181,
+        "price": 0,
+        "reviewScore": 33,
+        "publisherClass": "AA",
+        "year": 2023
+      },
+      {
+        "steamId": 2073850,
+        "name": "THE FINALS",
+        "copiesSold": 19177353,
+        "price": 0,
+        "reviewScore": 78,
+        "publisherClass": "AA",
+        "year": 2023
+      },
+      {
+        "steamId": 1086940,
+        "name": "Baldur's Gate 3",
+        "copiesSold": 17654667,
+        "price": 59.99,
+        "reviewScore": 97,
+        "publisherClass": "AAA",
+        "year": 2023
+      },
+      {
+        "steamId": 1966720,
+        "name": "Lethal Company",
+        "copiesSold": 16860089,
+        "price": 9.99,
+        "reviewScore": 97,
+        "publisherClass": "AA",
+        "year": 2023
+      },
+      {
+        "steamId": 990080,
+        "name": "Hogwarts Legacy",
+        "copiesSold": 10916853,
+        "price": 59.99,
+        "reviewScore": 90,
+        "publisherClass": "AAA",
+        "year": 2023
+      },
+      {
+        "steamId": 1144200,
+        "name": "Ready or Not",
+        "copiesSold": 9654501,
+        "price": 49.99,
+        "reviewScore": 79,
+        "publisherClass": "AA",
+        "year": 2023
+      },
+      {
+        "steamId": 2551020,
+        "name": "One-armed robber",
+        "copiesSold": 8175352,
+        "price": 0,
+        "reviewScore": 91,
+        "publisherClass": "Indie",
+        "year": 2023
+      },
+      {
+        "steamId": 1942280,
+        "name": "Brotato",
+        "copiesSold": 8016888,
+        "price": 4.99,
+        "reviewScore": 96,
+        "publisherClass": "Indie",
+        "year": 2023
+      },
+      {
+        "steamId": 1868140,
+        "name": "DAVE THE DIVER",
+        "copiesSold": 7547688,
+        "price": 19.99,
+        "reviewScore": 96,
+        "publisherClass": "AA",
+        "year": 2023
+      },
+      {
+        "steamId": 1468810,
+        "name": "鬼谷八荒 Tale of Immortal",
+        "copiesSold": 6790865,
+        "price": 19.99,
+        "reviewScore": 56,
+        "publisherClass": "AA",
+        "year": 2023
+      },
+      {
+        "steamId": 2050650,
+        "name": "Resident Evil 4",
+        "copiesSold": 6466632,
+        "price": 39.99,
+        "reviewScore": 97,
+        "publisherClass": "AAA",
+        "year": 2023
+      },
+      {
+        "steamId": 1049590,
+        "name": "Eternal Return",
+        "copiesSold": 6453954,
+        "price": 0,
+        "reviewScore": 77,
+        "publisherClass": "AA",
+        "year": 2023
+      },
+      {
+        "steamId": 1260320,
+        "name": "Party Animals",
+        "copiesSold": 6029322,
+        "price": 19.99,
+        "reviewScore": 80,
+        "publisherClass": "AA",
+        "year": 2023
+      },
+      {
+        "steamId": 1928420,
+        "name": "Farlight 84",
+        "copiesSold": 5183543,
+        "price": 0,
+        "reviewScore": 76,
+        "publisherClass": "Indie",
+        "year": 2023
+      }
+    ],
+    "2024": [
+      {
+        "steamId": 2767030,
+        "name": "Marvel Rivals",
+        "copiesSold": 29248167,
+        "price": 0,
+        "reviewScore": 75,
+        "publisherClass": "AAA",
+        "year": 2024
+      },
+      {
+        "steamId": 2507950,
+        "name": "Delta Force",
+        "copiesSold": 21215727,
+        "price": 0,
+        "reviewScore": 58,
+        "publisherClass": "AA",
+        "year": 2024
+      },
+      {
+        "steamId": 1326470,
+        "name": "Sons Of The Forest",
+        "copiesSold": 16141753,
+        "price": 29.99,
+        "reviewScore": 89,
+        "publisherClass": "AA",
+        "year": 2024
+      },
+      {
+        "steamId": 251570,
+        "name": "7 Days to Die",
+        "copiesSold": 15935103,
+        "price": 44.99,
+        "reviewScore": 87,
+        "publisherClass": "AA",
+        "year": 2024
+      },
+      {
+        "steamId": 2709570,
+        "name": "Supermarket Together",
+        "copiesSold": 15491558,
+        "price": 0,
+        "reviewScore": 94,
+        "publisherClass": "Indie",
+        "year": 2024
+      },
+      {
+        "steamId": 2358720,
+        "name": "Black Myth: Wukong",
+        "copiesSold": 14775339,
+        "price": 59.99,
+        "reviewScore": 96,
+        "publisherClass": "AAA",
+        "year": 2024
+      },
+      {
+        "steamId": 553850,
+        "name": "HELLDIVERS™ 2",
+        "copiesSold": 13924387,
+        "price": 39.99,
+        "reviewScore": 73,
+        "publisherClass": "AAA",
+        "year": 2024
+      },
+      {
+        "steamId": 2139460,
+        "name": "Once Human",
+        "copiesSold": 12834112,
+        "price": 0,
+        "reviewScore": 79,
+        "publisherClass": "AA",
+        "year": 2024
+      },
+      {
+        "steamId": 2567870,
+        "name": "Chained Together",
+        "copiesSold": 11684592,
+        "price": 4.99,
+        "reviewScore": 90,
+        "publisherClass": "AA",
+        "year": 2024
+      },
+      {
+        "steamId": 2835570,
+        "name": "Buckshot Roulette",
+        "copiesSold": 8606058,
+        "price": 2.99,
+        "reviewScore": 95,
+        "publisherClass": "Indie",
+        "year": 2024
+      },
+      {
+        "steamId": 3097560,
+        "name": "Liar's Bar",
+        "copiesSold": 8125210,
+        "price": 6.99,
+        "reviewScore": 89,
+        "publisherClass": "Indie",
+        "year": 2024
+      },
+      {
+        "steamId": 526870,
+        "name": "Satisfactory",
+        "copiesSold": 7829000,
+        "price": 39.99,
+        "reviewScore": 97,
+        "publisherClass": "AAA",
+        "year": 2024
+      },
+      {
+        "steamId": 2694490,
+        "name": "Path of Exile 2",
+        "copiesSold": 7741703,
+        "price": 0,
+        "reviewScore": 76,
+        "publisherClass": "AAA",
+        "year": 2024
+      },
+      {
+        "steamId": 2379780,
+        "name": "Balatro",
+        "copiesSold": 6574237,
+        "price": 14.99,
+        "reviewScore": 98,
+        "publisherClass": "AA",
+        "year": 2024
+      },
+      {
+        "steamId": 2074920,
+        "name": "The First Descendant",
+        "copiesSold": 6544869,
+        "price": 0,
+        "reviewScore": 57,
+        "publisherClass": "AA",
+        "year": 2024
+      }
+    ],
+    "2025": [
+      {
+        "steamId": 3241660,
+        "name": "R.E.P.O.",
+        "copiesSold": 22291903,
+        "price": 9.99,
+        "reviewScore": 96,
+        "publisherClass": "AA",
+        "year": 2025
+      },
+      {
+        "steamId": 3527290,
+        "name": "PEAK",
+        "copiesSold": 20657101,
+        "price": 7.99,
+        "reviewScore": 95,
+        "publisherClass": "AA",
+        "year": 2025
+      },
+      {
+        "steamId": 3240220,
+        "name": "Grand Theft Auto V Enhanced",
+        "copiesSold": 16488988,
+        "price": 44.99,
+        "reviewScore": 85,
+        "publisherClass": "AAA",
+        "year": 2025
+      },
+      {
+        "steamId": 2807960,
+        "name": "Battlefield™ 6",
+        "copiesSold": 10820607,
+        "price": 69.99,
+        "reviewScore": 63,
+        "publisherClass": "AAA",
+        "year": 2025
+      },
+      {
+        "steamId": 1808500,
+        "name": "ARC Raiders",
+        "copiesSold": 9529336,
+        "price": 39.99,
+        "reviewScore": 82,
+        "publisherClass": "AA",
+        "year": 2025
+      },
+      {
+        "steamId": 3164500,
+        "name": "Schedule I",
+        "copiesSold": 9134421,
+        "price": 19.99,
+        "reviewScore": 98,
+        "publisherClass": "AA",
+        "year": 2025
+      },
+      {
+        "steamId": 1943950,
+        "name": "Escape the Backrooms",
+        "copiesSold": 8789141,
+        "price": 9.99,
+        "reviewScore": 90,
+        "publisherClass": "AA",
+        "year": 2025
+      },
+      {
+        "steamId": 3564740,
+        "name": "Where Winds Meet",
+        "copiesSold": 8587652,
+        "price": 0,
+        "reviewScore": 86,
+        "publisherClass": "AAA",
+        "year": 2025
+      },
+      {
+        "steamId": 3949040,
+        "name": "RV There Yet?",
+        "copiesSold": 7702255,
+        "price": 7.99,
+        "reviewScore": 90,
+        "publisherClass": "Indie",
+        "year": 2025
+      },
+      {
+        "steamId": 3354750,
+        "name": "skate.",
+        "copiesSold": 6077711,
+        "price": 0,
+        "reviewScore": 70,
+        "publisherClass": "AAA",
+        "year": 2025
+      },
+      {
+        "steamId": 2246340,
+        "name": "Monster Hunter Wilds",
+        "copiesSold": 5971486,
+        "price": 39.99,
+        "reviewScore": 50,
+        "publisherClass": "AAA",
+        "year": 2025
+      },
+      {
+        "steamId": 513710,
+        "name": "SCUM",
+        "copiesSold": 5863268,
+        "price": 44.99,
+        "reviewScore": 74,
+        "publisherClass": "AA",
+        "year": 2025
+      },
+      {
+        "steamId": 1030300,
+        "name": "Hollow Knight: Silksong",
+        "copiesSold": 5776907,
+        "price": 19.99,
+        "reviewScore": 90,
+        "publisherClass": "AA",
+        "year": 2025
+      },
+      {
+        "steamId": 2073620,
+        "name": "Arena Breakout: Infinite",
+        "copiesSold": 5217064,
+        "price": 0,
+        "reviewScore": 74,
+        "publisherClass": "Indie",
+        "year": 2025
+      },
+      {
+        "steamId": 2943650,
+        "name": "FragPunk",
+        "copiesSold": 4824591,
+        "price": 0,
+        "reviewScore": 74,
+        "publisherClass": "AAA",
+        "year": 2025
+      }
+    ],
+    "2026": [
+      {
+        "steamId": 1623730,
+        "name": "Palworld",
+        "copiesSold": 21208152,
+        "price": 29.99,
+        "reviewScore": 95,
+        "publisherClass": "AA",
+        "year": 2026
+      },
+      {
+        "steamId": 892970,
+        "name": "Valheim",
+        "copiesSold": 17471206,
+        "price": 29.99,
+        "reviewScore": 94,
+        "publisherClass": "AAA",
+        "year": 2026
+      },
+      {
+        "steamId": 4704690,
+        "name": "MECCHA CHAMELEON",
+        "copiesSold": 16456374,
+        "price": 5.99,
+        "reviewScore": 90,
+        "publisherClass": "AA",
+        "year": 2026
+      },
+      {
+        "steamId": 4001890,
+        "name": "How to Fish",
+        "copiesSold": 9886724,
+        "price": 7.99,
+        "reviewScore": 96,
+        "publisherClass": "Indie",
+        "year": 2026
+      },
+      {
+        "steamId": 2868840,
+        "name": "Slay the Spire 2",
+        "copiesSold": 7714497,
+        "price": 24.99,
+        "reviewScore": 66,
+        "publisherClass": "AA",
+        "year": 2026
+      },
+      {
+        "steamId": 4262460,
+        "name": "ROB RUN",
+        "copiesSold": 6560729,
+        "price": 0,
+        "reviewScore": 50,
+        "publisherClass": "Indie",
+        "year": 2026
+      },
+      {
+        "steamId": 1203620,
+        "name": "Enshrouded",
+        "copiesSold": 5684899,
+        "price": 39.99,
+        "reviewScore": 87,
+        "publisherClass": "AA",
+        "year": 2026
+      },
+      {
+        "steamId": 3892270,
+        "name": "Gamble With Your Friends",
+        "copiesSold": 5106746,
+        "price": 7.99,
+        "reviewScore": 92,
+        "publisherClass": "Indie",
+        "year": 2026
+      },
+      {
+        "steamId": 1962700,
+        "name": "Subnautica 2",
+        "copiesSold": 4979986,
+        "price": 29.99,
+        "reviewScore": 92,
+        "publisherClass": "AA",
+        "year": 2026
+      },
+      {
+        "steamId": 1867240,
+        "name": "WARDOGS",
+        "copiesSold": 3930668,
+        "price": 39.99,
+        "reviewScore": 71,
+        "publisherClass": "AA",
+        "year": 2026
+      },
+      {
+        "steamId": 4115450,
+        "name": "Phantom Blade Zero",
+        "copiesSold": 3577829,
+        "price": 59.99,
+        "reviewScore": 96,
+        "publisherClass": "AA",
+        "year": 2026
+      },
+      {
+        "steamId": 3678970,
+        "name": "TBH: Task Bar Hero",
+        "copiesSold": 3566691,
+        "price": 0,
+        "reviewScore": 62,
+        "publisherClass": "Indie",
+        "year": 2026
+      },
+      {
+        "steamId": 3393110,
+        "name": "AION 2",
+        "copiesSold": 3534449,
+        "price": 0,
+        "reviewScore": 55,
+        "publisherClass": "AA",
+        "year": 2026
+      },
+      {
+        "steamId": 387990,
+        "name": "Scrap Mechanic",
+        "copiesSold": 3509881,
+        "price": 28.99,
+        "reviewScore": 92,
+        "publisherClass": "AA",
+        "year": 2026
+      },
+      {
+        "steamId": 2483190,
+        "name": "Forza Horizon 6",
+        "copiesSold": 3373247,
+        "price": 69.99,
+        "reviewScore": 81,
+        "publisherClass": "AAA",
+        "year": 2026
+      }
+    ]
+  }
+}
