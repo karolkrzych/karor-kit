@@ -1,8 +1,8 @@
-# Raport tygodniowy — 2026-11-30
+# Raport tygodniowy — 2026-12-07
 
 ## Tempo sprzedaży komparatorów
 
-Okno: 7 dni (2026-11-23 → 2026-11-30). Szacunek: przyrost recenzji × 35, znormalizowany do tygodnia.
+Okno: 7 dni (2026-11-30 → 2026-12-07). Szacunek: przyrost recenzji × 35, znormalizowany do tygodnia.
 
 | Gra | Δ recenzji | est. sprzedaż/tydzień |
 |---|---:|---:|
@@ -11,25 +11,25 @@ Okno: 7 dni (2026-11-23 → 2026-11-30). Szacunek: przyrost recenzji × 35, znor
 
 | Klaster | premiery 2026 | Δ | heat (mln) | Δ heat | nowi w top 10 |
 |---|---:|---:|---:|---:|---|
-| roguelike-deckbuilder | 934 | +18 | 22.2 | +0.11 | — |
-| auto-battler | 933 | +42 | 13.7 | +0.15 | — |
-| action-roguelike | 702 | +15 | 79.5 | +0.19 | — |
-| bullet-heaven | 632 | +31 | 25.1 | +0.04 | — |
-| tactics-roguelite | 545 | +11 | 4.5 | +0.01 | — |
-| metroidvania | 304 | +2 | 11.1 | +0.06 | — |
+| roguelike-deckbuilder | 979 | +45 | 22.1 | -0.05 | — |
+| auto-battler | 1000 | +67 | 13.6 | -0.05 | — |
+| action-roguelike | 719 | +17 | 79.3 | -0.19 | — |
+| bullet-heaven | 692 | +60 | 25.0 | -0.10 | — |
+| tactics-roguelite | 562 | +17 | 4.6 | +0.06 | Pixel Starships |
+| metroidvania | 312 | +8 | 11.0 | -0.03 | — |
 
 ## Tło rynku: największe ruchy heat
 
 | Tag | heat (mln) | Δ (mln) |
 |---|---:|---:|
-| Extraction Shooter | 77.9 | +1.41 |
-| Online Co-Op | 205.9 | +0.57 |
-| Idler | 71.5 | +0.50 |
-| Horror | 134.8 | +0.26 |
-| Psychological Horror | 94.7 | +0.22 |
-| Open World Survival Craft | 92.5 | +0.19 |
-| Puzzle | 45.8 | +0.19 |
-| Action RPG | 76.2 | +0.17 |
+| 2D Platformer | 11.3 | -1.43 |
+| Online Co-Op | 204.6 | -1.29 |
+| Open World Survival Craft | 91.9 | -0.62 |
+| Idler | 72.1 | +0.60 |
+| Extraction Shooter | 78.5 | +0.59 |
+| Horror | 134.3 | -0.54 |
+| Automation | 50.1 | -0.25 |
+| Psychological Horror | 94.5 | -0.25 |
 
 ---
 *Szacunki względne (Boxleiter ×35); metodologia i pułapki: METHODOLOGY.md.*
